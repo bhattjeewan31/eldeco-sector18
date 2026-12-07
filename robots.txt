@@ -1,1 +1,5 @@
-User-agent: *\nAllow: /\n# Add Sitemap: https://YOUR-FINAL-DOMAIN/sitemap.xml after deployment\n
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bhattjeewan31.github.io/eldeco-sector18/sitemap.xml
