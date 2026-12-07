@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\n# Add Sitemap: https://YOUR-FINAL-DOMAIN/sitemap.xml after deployment\n
