@@ -1,9 +1,18 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bhattjeewan31.github.io/eldeco-sector18/</loc></url>
-  <url><loc>https://bhattjeewan31.github.io/eldeco-sector18/project.html</loc></url>
-  <url><loc>https://bhattjeewan31.github.io/eldeco-sector18/location.html</loc></url>
-  <url><loc>https://bhattjeewan31.github.io/eldeco-sector18/connectivity.html</loc></url>
-  <url><loc>https://bhattjeewan31.github.io/eldeco-sector18/faqs.html</loc></url>
+  <url>
+    <loc>https://bhattjeewan31.github.io/eldeco-sector18/</loc>
+  </url>
+  <url>
+    <loc>https://bhattjeewan31.github.io/eldeco-sector18/project.html</loc>
+  </url>
+  <url>
+    <loc>https://bhattjeewan31.github.io/eldeco-sector18/location.html</loc>
+  </url>
+  <url>
+    <loc>https://bhattjeewan31.github.io/eldeco-sector18/connectivity.html</loc>
+  </url>
+  <url>
+    <loc>https://bhattjeewan31.github.io/eldeco-sector18/faqs.html</loc>
+  </url>
 </urlset>
