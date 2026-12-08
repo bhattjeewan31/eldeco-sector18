@@ -1,5 +1,2 @@
-
 User-agent: *
-Allow: /
-
-Sitemap: https://bhattjeewan31.github.io/eldeco-sector18/sitemap.xml
+Allow: /Sitemap: https://bhattjeewan31.github.io/eldeco-sector18/sitemap.xml
